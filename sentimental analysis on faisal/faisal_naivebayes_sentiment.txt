@@ -1,0 +1,33 @@
+Naive Bayes Sentiment Analysis for Faisal
+----------------------------------------
+
+Comment: faisal is a good boy
+Predicted Sentiment: positive
+
+Comment: faisal is talented
+Predicted Sentiment: positive
+
+Comment: faisal is beating everone
+Predicted Sentiment: positive
+
+Comment: faisal use sometime bad language 
+Predicted Sentiment: negative
+
+Comment: faisal abusing mostly
+Predicted Sentiment: positive
+
+Comment: faisal gain good marks 
+Predicted Sentiment: positive
+
+Comment: faisal is favourite of teachers
+Predicted Sentiment: positive
+
+Comment: he is behave bad sometime
+Predicted Sentiment: negative
+
+Comment: but he is good boy 
+Predicted Sentiment: positive
+
+Comment: he helps others 
+Predicted Sentiment: positive
+
